@@ -2,7 +2,7 @@
 // CHATBOT DATABASE
 
 const database = {
-    
+
     "who is hassan": "hassan is a student also a content creator",
 
     "who is hassan samad": "hassan is a student also a content creator",
@@ -12,9 +12,9 @@ const database = {
     "hassans age": "hassan is 16 years old",
 
     "hassan's age": "hassan is 16 years old",
- 
+
     "hello": "Hello! How are you?",
-    
+
     "hi": "Hey! Welcome to Hyzen Chatbot.",
 
     "what is your name": "My name is Hyzen.",
@@ -27,7 +27,37 @@ const database = {
 
     "bye": "Goodbye! Have a nice day.",
 
-    "thank you": "You're welcome!"
+    "thank you": "You're welcome!",
+
+    "what is bano qabil": "Bano Qabil is a free IT training program by Alkhidmat Karachi.",
+
+    "who started bano qabil": "Bano Qabil is an initiative of Alkhidmat Foundation.",
+
+    "where is bano qabil": "Bano Qabil provides IT training through institutes and centers in Karachi.",
+
+    "what courses are offered": "Bano Qabil offers different IT and digital skills courses.",
+
+    "is bano qabil free": "Yes, Bano Qabil offers free IT training programs.",
+
+    "what is cit": "CIT stands for Certificate in Information Technology.",
+
+    "what is programming": "Programming is the process of writing instructions for computers.",
+
+    "what is html": "HTML stands for HyperText Markup Language. It is used to create web page structures.",
+
+    "what is css": "CSS stands for Cascading Style Sheets. It is used to style websites.",
+
+    "what is javascript": "JavaScript is a programming language used to make websites interactive.",
+
+    "who is sir adil ahmed shekhani": "Sir Adil Ahmed Shekhani is an instructor who teaches CIT and Programming Foundations.",
+
+    "what is github": "GitHub is a platform used to store, manage and share code.",
+
+    "what is netlify": "Netlify is a platform used to deploy and host websites.",
+
+    "what is an assignment": "An assignment is a task given to students to practice and demonstrate their skills.",
+
+    "what is a chatbot": "A chatbot is a program that communicates with users and provides automated responses."
 
 };
 
@@ -90,7 +120,7 @@ function sendMessage() {
 
 // ENTER KEY SUPPORT
 
-document.getElementById("userInput").addEventListener("keydown", function(event) {
+document.getElementById("userInput").addEventListener("keydown", function (event) {
 
     if (event.key === "Enter") {
         sendMessage();
