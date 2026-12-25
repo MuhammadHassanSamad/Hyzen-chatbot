@@ -2,6 +2,16 @@
 // CHATBOT DATABASE
 
 const database = {
+    
+    "who is hassan": "hassan is a student also a content creator",
+
+    "who is hassan samad": "hassan is a student also a content creator",
+
+    "hassan age": "hassan is 16 years old",
+
+    "hassans age": "hassan is 16 years old",
+
+    "hassan's age": "hassan is 16 years old",
  
     "hello": "Hello! How are you?",
     
